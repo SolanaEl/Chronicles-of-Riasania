@@ -1,0 +1,252 @@
+fileFormatVersion: 2
+guid: d1c37bb567d193a48acc52707690ce9d
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: Cube.001
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Walk
+      takeName: Walk
+      internalID: 2667949614841947897
+      firstFrame: 0
+      lastFrame: 29
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Attack
+      takeName: Attack
+      internalID: 6720303635017113406
+      firstFrame: 0
+      lastFrame: 12
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: enemy(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Armature
+      parentName: enemy(Clone)
+      position: {x: -0.021180134, y: 0.66327685, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Bone
+      parentName: Armature
+      position: {x: -0, y: 0, z: -0.00345602}
+      rotation: {x: 0.7064569, y: 0.030309295, z: -0.030309308, w: 0.7064569}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: Bone.005
+      parentName: Bone
+      position: {x: 2.3283063e-11, y: 0.0063445, z: -1.2557311e-12}
+      rotation: {x: -0, y: -0.00000008754433, z: 0.07309606, w: 0.99732494}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone.001
+      parentName: Armature
+      position: {x: 0.000024971123, y: -0.0051153856, z: 0.0002979949}
+      rotation: {x: 0.8614105, y: 0.10414868, z: 0.042825654, w: -0.49526858}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1}
+    - name: Bone.002
+      parentName: Bone.001
+      position: {x: 7.4505804e-11, y: 0.0017301618, z: 1.4901161e-10}
+      rotation: {x: 0.16976266, y: -0.012219177, z: 0.3442759, w: 0.92331225}
+      scale: {x: 0.99999976, y: 1.0000004, z: 1.0000004}
+    - name: Bone.003
+      parentName: Armature
+      position: {x: 6.145108e-19, y: 0.0047297855, z: 0.00072349206}
+      rotation: {x: -0.4892732, y: 0.30796632, z: 0.2768461, w: -0.76754457}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: Bone.004
+      parentName: Bone.003
+      position: {x: 1.4901161e-10, y: 0.0021433579, z: 3.1664968e-10}
+      rotation: {x: -0.19897524, y: 0.23250173, z: 0.34119725, w: 0.88878363}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Bone.006
+      parentName: Armature
+      position: {x: 0.00021180135, y: -0.0024875957, z: -0.0034728376}
+      rotation: {x: 0.55580294, y: -0.41601613, z: 0.549409, w: -0.46493396}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000004}
+    - name: Bone.007
+      parentName: Bone.006
+      position: {x: -2.3283064e-12, y: 0.0013032889, z: 3.7252902e-11}
+      rotation: {x: -0.039258067, y: -0.0019420685, z: 0.1266068, w: 0.9911739}
+      scale: {x: 1.0000001, y: 1, z: 1.0000004}
+    - name: Bone.013
+      parentName: Bone.007
+      position: {x: 5.122274e-11, y: 0.001521209, z: -5.5879353e-11}
+      rotation: {x: 0.024663309, y: -0.0030244172, z: 0.04687605, w: 0.99859166}
+      scale: {x: 1.0000002, y: 1.0000007, z: 1.0000001}
+    - name: Bone.008
+      parentName: Armature
+      position: {x: 0.00021180135, y: 0.0023537118, z: -0.0035250178}
+      rotation: {x: 0.427865, y: -0.5143826, z: 0.44397327, w: -0.59601164}
+      scale: {x: 1, y: 1.0000002, z: 1}
+    - name: Bone.009
+      parentName: Bone.008
+      position: {x: 2.840534e-10, y: 0.0011844094, z: 3.7252902e-11}
+      rotation: {x: -0.057806656, y: 0.007619709, z: -0.10194184, w: 0.9930802}
+      scale: {x: 0.9999998, y: 0.99999964, z: 1}
+    - name: Bone.012
+      parentName: Bone.009
+      position: {x: -1.8626451e-11, y: 0.0016139423, z: -1.6763806e-10}
+      rotation: {x: 0.0054100663, y: -0.002369009, z: -0.024123073, w: 0.99969155}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1}
+    - name: Bone.010
+      parentName: Armature
+      position: {x: 0.000024971123, y: -0.0051153856, z: 0.0002979949}
+      rotation: {x: 0.3405132, y: 0.004453194, z: 0.01822969, w: 0.94005245}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone.011
+      parentName: Armature
+      position: {x: 6.145108e-19, y: 0.0047297855, z: 0.00072349206}
+      rotation: {x: -0.000000071706644, y: 0.31290874, z: 0.9497832, w: -0.000000023623953}
+      scale: {x: 0.9999998, y: 1, z: 1.0000001}
+    - name: Cube.001
+      parentName: enemy(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

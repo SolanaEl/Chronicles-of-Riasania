@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e2c4f1b6d9a4037b5e8c2d1f4a6b903, type: 3}
+  m_Name: GunShotFlashSprites
+  m_EditorClassIdentifier: 
+  frames:
+  - {fileID: 21300000, guid: d99f26b81da85d849883877bb8535e41, type: 3}
+  - {fileID: 21300000, guid: a8d19fe0b38dcb947b4e92411c493a3f, type: 3}
+  - {fileID: 21300000, guid: e7ac7e79084888249830422c9ac58962, type: 3}
+  - {fileID: 21300000, guid: 400083dac034c254fac14f2dccd54f9d, type: 3}
+  - {fileID: 21300000, guid: 31ea51de1d6b2564aa6a74d26da6ee82, type: 3}
+  - {fileID: 21300000, guid: 1328fa556b7691447bb58ecf1574e775, type: 3}
+  - {fileID: 21300000, guid: b6653a5d26615eb4896aeea13f1b6d6e, type: 3}
+  - {fileID: 21300000, guid: 7befa87b514d1124fb73bb67ed2791cb, type: 3}
